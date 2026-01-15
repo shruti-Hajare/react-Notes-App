@@ -1,12 +1,29 @@
-# React + Vite
+# React Notes App 📝
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and basic Notes application built using **React.js**.  
+This project is created mainly for **practicing core React concepts** through a real-world use case.
 
-Currently, two official plugins are available:
+## 🚀 Features
+- Add notes with title and details
+- Display notes dynamically
+- Delete notes
+- Responsive and clean UI
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🧠 React Concepts Practiced
+- Functional Components
+- useState Hook
+- Controlled Components
+- Event handling
+- State immutability using spread operator
+- Dynamic rendering using map()
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
+- React.js
+- JavaScript (ES6)
+- HTML
+- Tailwind CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📌 Purpose of the Project
+This is a **basic beginner-friendly React project** built to strengthen understanding of React fundamentals such as state management, form handling, and dynamic UI updates.
+
+
